@@ -1,4 +1,4 @@
-# Pong AI — Policy Gradient with a CNN
+# Pong AI — with a CNN
 
 A reinforcement-learning agent that teaches itself to play **Atari Pong** using a convolutional neural network and the REINFORCE algorithm (vanilla policy gradient).
 
